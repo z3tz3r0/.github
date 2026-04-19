@@ -8,7 +8,7 @@
 
 <br>
 
-# Kittipan Wangsakarn
+# Kittipan W
 
 Full-stack software developer.
 
